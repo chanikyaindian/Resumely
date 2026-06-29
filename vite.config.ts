@@ -12,6 +12,11 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+
+  nitro: {
+    preset: "vercel",
+  },
+
   vite: {
     ssr: {
       // mongodb is a CJS package that uses internal require() for optional deps.
