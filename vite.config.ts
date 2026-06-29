@@ -15,13 +15,6 @@ export default defineConfig({
 
   nitro: {
     preset: "vercel",
-  },
-
-  vite: {
-    ssr: {
-      // mongodb is a CJS package that uses internal require() for optional deps.
-      // Externalize so Node's CJS loader handles it instead of Vite ESM transform.
-      external: ["mongodb"],
-    },
-  },
+  }
+  
 });
